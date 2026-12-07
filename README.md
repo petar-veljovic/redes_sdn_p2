@@ -1,5 +1,7 @@
 # Trabalho SDN - Parte 2: roteamento dinâmico, tolerância a falhas e desempenho
 
+Autor: Petar Veljovic
+
 Controlador Ryu (OpenFlow 1.3) com grafo NetworkX, roteamento **OSPF** e **ECMP**,
 tratamento de falhas de enlace e automação dos experimentos no Mininet.
 
